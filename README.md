@@ -2,16 +2,15 @@
 
 An AI-powered platform for customizing web templates using natural language. Select a starter template, describe your changes in plain English, and watch as the AI generates the code in real-time.
 
-![Screenshot](docs/screenshot.png)
 
 ## Features
 
-- 🎨 **Template Selection** - Choose from pre-built starter templates (Landing Pages, Dashboards, Portfolios)
-- 💬 **Natural Language Customization** - Describe changes like "Add dark mode" or "Make the header sticky"
-- ⚡ **Real-time Streaming** - See code generated token-by-token as the AI works
-- 👀 **Live Preview** - Instant visual feedback with responsive viewport controls
-- 📱 **Responsive Testing** - Preview on desktop, tablet, and mobile viewports
-- 📋 **Export Code** - Copy or download the generated React component
+- **Template Selection** - Choose from pre-built starter templates (Landing Pages, Dashboards, Portfolios)
+- **Natural Language Customization** - Describe changes like "Add dark mode" or "Make the header sticky"
+- **Real-time Streaming** - See code generated token-by-token as the AI works
+- **Live Preview** - Instant visual feedback with responsive viewport controls
+- **Responsive Testing** - Preview on desktop, tablet, and mobile viewports
+- **Export Code** - Copy or download the generated React component
 
 ## Tech Stack
 
